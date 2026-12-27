@@ -62,7 +62,7 @@ jobs:
           mkdir -p ./docs/reports
           cp -r ./build/reports/{detekt,kover,tests} ./docs/reports
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
